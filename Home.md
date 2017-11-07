@@ -20,9 +20,9 @@ local_rank=0, rank=1, size=2`
 
 3. To run the nt3 benchmark on cori
 
-git clone https://github.com/ECP-Candle/Benchmarks
-git checkout data_parallel
-pushd Benchmarks/Pilot1/NT3/
+git clone https://github.com/ECP-Candle/Benchmarks   
+git checkout data_parallel   
+pushd Benchmarks/Pilot1/NT3/   
 
 `qsub nt3_baseline_keras2_qsub_cori.sh`
 calls
