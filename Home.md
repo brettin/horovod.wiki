@@ -25,7 +25,7 @@ If horovod is correctly installed and you environment is in good shape, you shou
 `pushd Benchmarks/Pilot1/NT3/`   
 
 a) Set the number of nodes to run on in `nt3_baseline_keras2_qsub_cori.sh`   
-b) Change the number of epochs if you want to in `nt3_default_model.txt`   
+b) Change the number of epochs if you want to in `nt3_default_model.txt`. The number of epochs can be reduced by the number of the nodes. So if in single node mode you want 400 epochs, and you do 200 nodes, then set the epochs to 2. 
 
 qsub nt3_baseline_keras2_qsub_cori.sh   
 calls   
