@@ -24,6 +24,7 @@ If horovod is correctly installed and you environment is in good shape, you shou
 `git checkout data_parallel`   
 `pushd Benchmarks/Pilot1/NT3/`   
 
-`qsub nt3_baseline_keras2_qsub_cori.sh`
-calls
-`nt3_baseline_keras2_cori.sh`
+qsub nt3_baseline_keras2_qsub_cori.sh   
+calls   
+nt3_baseline_keras2_cori.sh   
+
