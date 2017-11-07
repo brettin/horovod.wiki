@@ -1,4 +1,4 @@
-Welcome to the horovod wiki!
+Welcome to my notes on running the CANDLE benchmarks in data parallel mode using the Uber horovod technology.
 
 Currently, these codes are in the https://github.com/brettin/horovod repository, in the examples directory.
 
