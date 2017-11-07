@@ -24,8 +24,8 @@ If horovod is correctly installed and you environment is in good shape, you shou
 `git checkout data_parallel`   
 `pushd Benchmarks/Pilot1/NT3/`   
 
-Set the number of nodes to run on in `nt3_baseline_keras2_qsub_cori.sh`
-Change the number of epochs if you want to in `nt3_default_model.txt`
+Set the number of nodes to run on in `nt3_baseline_keras2_qsub_cori.sh`   
+Change the number of epochs if you want to in `nt3_default_model.txt`   
 
 qsub nt3_baseline_keras2_qsub_cori.sh   
 calls   
