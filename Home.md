@@ -4,14 +4,14 @@ Currently, these codes are in the https://github.com/brettin/horovod repository,
 
 1. Testing the installation with a simple debug script
 
-`pushd examples   
-qsub debug.sh`
+`pushd examples  ` 
+`qsub debug.sh   `
 
 If horovod is correctly installed and you environment is in good shape, you should get output like this:
 
-`/global/homes/b/brettin/horovod_install_prasanna   
-local_rank=0, rank=0, size=2   
-local_rank=0, rank=1, size=2`
+`/global/homes/b/brettin/horovod_install_prasanna   `  
+`local_rank=0, rank=0, size=2   `
+`local_rank=0, rank=1, size=2   `
 
 
 2. To run the keras_mnist.py example on cori.nersc.gov, 
