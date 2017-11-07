@@ -2,7 +2,7 @@ Welcome to my notes on running the CANDLE benchmarks in data parallel mode using
 
 Currently, these codes are in the https://github.com/brettin/horovod repository, in the examples directory.
 
-1. Testing the installation with a simple debug script
+**1. Testing the installation with a simple debug script**
 
 `pushd examples  ` 
 `qsub debug.sh   `
@@ -14,18 +14,18 @@ If horovod is correctly installed and you environment is in good shape, you shou
 `local_rank=0, rank=1, size=2   `
 
 
-2. To run the keras_mnist.py example on cori.nersc.gov, 
+**2. To run the keras_mnist.py example on cori.nersc.gov,** 
 
 `sbatch qsub_cori.sh`
 
-3. To run the nt3 benchmark on cori
+**3. To run the nt3 benchmark on cori**
 
 `git clone https://github.com/ECP-Candle/Benchmarks`   
 `git checkout data_parallel`   
 `pushd Benchmarks/Pilot1/NT3/`   
 
-Set the number of nodes to run on in `nt3_baseline_keras2_qsub_cori.sh`   
-Change the number of epochs if you want to in `nt3_default_model.txt`   
+a) Set the number of nodes to run on in `nt3_baseline_keras2_qsub_cori.sh`   
+b) Change the number of epochs if you want to in `nt3_default_model.txt`   
 
 qsub nt3_baseline_keras2_qsub_cori.sh   
 calls   
